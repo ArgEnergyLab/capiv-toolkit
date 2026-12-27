@@ -1,0 +1,22 @@
+# Datos crudos (descargados desde datos.energia.gob.ar)
+data/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Build y cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Notebooks y temporales
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
